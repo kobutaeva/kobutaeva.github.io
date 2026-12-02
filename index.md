@@ -54,7 +54,7 @@ capture how class positions differ from one generation to the next and how the i
 
 ## Journal Articles
 
-1.  **A Tale of Two Transitions: Mobility Dynamics in China and Russia after Central Planning** (with Lian Chen, Steven N. Durlauf, and Albert F. Park), *Journal of Applied Econometrics*, 1–22, 2026, [https://doi.org/10.1002/jae.70085](https://doi.org/10.1002/jae.70085).<br>
+1.  **A Tale of Two Transitions: Mobility Dynamics in China and Russia after Central Planning** (with Lian Chen, Steven N. Durlauf, and Albert F. Park), *Journal of Applied Econometrics 41(7)*, 1046--1067, 2026, [https://doi.org/10.1002/jae.70085](https://doi.org/10.1002/jae.70085).<br>
     [🔗 NBER WP](https://www.nber.org/papers/w34124)
     <details style="text-align: justify;">
     <summary style="list-style: disclosure-closed inside; display: list-item;"><strong>Abstract</strong></summary>
